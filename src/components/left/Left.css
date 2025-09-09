@@ -1,0 +1,79 @@
+.left {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: #d0f4de;
+    padding: 25px 15px;
+}
+
+.left img {
+    width: 20px;
+}
+
+.left .menu {
+    display: block;
+    margin-left: 15px;
+    cursor: pointer;
+}
+
+.left .new-chat {
+    margin-top: 10px;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 15px;
+    background-color: #e6eaf1;
+    border-radius: 50px;
+    font-size: 14px;
+    color: gray;
+    cursor: pointer;
+}
+
+.left .recent {
+    display: flex;
+    flex-direction: column;
+}
+
+.left .recent-title {
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+.left .recent-entry {
+    display: flex;
+    align-items: start;
+    gap: 10px;
+    padding: 10px;
+    padding-right: 40px;
+    border-radius: 50px;
+    cursor: pointer;
+    color: #282828;
+    font-size: 14px;
+
+}
+
+.left .recent-chats {
+    max-height: 55vh;
+    overflow-y: scroll;
+    margin-top: 3px;
+}
+
+.left .recent-chats::-webkit-scrollbar {
+    display: none;
+}
+
+
+.left .recent-entry:hover {
+    background-color: #e6eaf1;
+}
+
+.left .bottom {
+    display: flex;
+    flex-direction: column;
+}
+
+.left .bottom-item {
+    padding-right: 10px;
+    cursor: pointer;
+}

@@ -1,0 +1,150 @@
+
+.main{
+    flex: 1;
+    min-height: 100vh;
+    padding-bottom: 15vh;
+    position: relative;
+}
+
+.main .nav{
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 22px;
+    padding: 20px;
+    color: #585858;
+}
+.result{
+    padding:20px 70px;
+}
+
+.main .nav .xlogo{
+    height: 50px;
+    /* border-radius: 50%; */
+}
+.xplorium{
+    height: 50px;
+}
+
+.main-container{
+    max-width: 900px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.main-container .greet{
+    margin: 70px 0;
+    font-size: 56px;
+    color: #c4c7c5;
+    font-weight: 500;
+    padding: 20px;
+}
+
+.main-container .greet span{
+    background: -webkit-linear-gradient(16deg, #4b90ff, #ff5546);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.main-bottom{
+    position: absolute;
+    bottom: 30px;
+    width: 100%;
+    max-width: 900px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+.search-bar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    background-color: #f0f4f9;
+    padding: 10px 20px;
+    border-radius: 50px;
+}
+
+.search-bar img{
+    width: 24px;
+    cursor: pointer;
+}
+
+.search-bar input{
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 18px;
+    padding: 8px;
+}
+
+.search-bar div{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.title{
+    display: flex;
+    align-items: center;
+    flex-direction: row-reverse;
+    margin-bottom: 15px;
+    
+}
+.result-img{
+    height: 50px;
+    border-radius: 50%;
+}
+.result-que{
+    margin-right: 10px;
+    background-color: #6d6d6d;
+    padding: 10px;
+    border-radius: 10px 10px 0px 10px;
+    color: white;
+}
+.result{
+
+}
+.result-passage{
+
+    max-height: 50vh;
+    overflow-y: scroll;
+    margin-top: 3px;
+}
+
+.result-passage::-webkit-scrollbar {
+    display: none;
+}
+
+.loader {
+    height: 15vh;
+    width: 15vh;
+ 
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin: auto; /* Center the loader horizontally */
+    opacity: 0.5;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+@media (max-width: 600px) {
+    .nav {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .search-bar {
+        flex-direction: column;
+    }
+
+    .search-bar img {
+        width: 100%;
+        max-width: 50px;
+    }
+}
